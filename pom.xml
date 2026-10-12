@@ -1,3 +1,4 @@
+
 <?xml version="1.0" encoding="UTF-8"?>
 <project xmlns="http://maven.apache.org/POM/4.0.0"
          xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
@@ -6,13 +7,14 @@
     <modelVersion>4.0.0</modelVersion>
 
     <groupId>com.student</groupId>
-    <artifactId>students-task-manager</artifactId>
+    <artifactId>student-task-manager</artifactId>
     <version>1.0.0</version>
     <packaging>war</packaging>
 
-    <build>
-        <finalName>students-task-manager</finalName>
+    <name>Student Task Management System</name>
 
+    <build>
+        <finalName>student-task-manager</finalName>
         <plugins>
             <plugin>
                 <groupId>org.apache.maven.plugins</groupId>
@@ -20,8 +22,6 @@
                 <version>3.4.0</version>
                 <configuration>
                     <failOnMissingWebXml>false</failOnMissingWebXml>
-                    <warSourceDirectory>${project.basedir}</warSourceDirectory>
-                    <warSourceExcludes>.git/**,.gitignore,README.md,pom.xml,target/**</warSourceExcludes>
                 </configuration>
             </plugin>
         </plugins>
